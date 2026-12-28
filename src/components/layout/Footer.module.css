@@ -1,0 +1,120 @@
+.footer {
+  background-color: var(--surface-vault);
+  color: var(--ink-bone);
+  border-top: 1px solid var(--rule-dark);
+  padding-top: clamp(4.5rem, 8vw, 7.5rem);
+  overflow: hidden;
+}
+
+.topGrid {
+  display: grid;
+  grid-template-columns: 1.5fr repeat(3, 1fr);
+  gap: clamp(2rem, 4vw, 4rem);
+  padding-bottom: clamp(3.5rem, 6vw, 5.5rem);
+  border-bottom: 1px solid var(--rule-dark);
+}
+
+.brandCol {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  max-width: 36ch;
+}
+
+.tagline {
+  font-size: var(--text-lg);
+  line-height: 1.35;
+  color: var(--ink-chalk);
+  letter-spacing: -0.02em;
+}
+
+.coordinates {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  color: var(--ink-smoke);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-top: auto;
+}
+
+.colTitle {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--ink-smoke);
+  margin-bottom: 1.2rem;
+}
+
+.linkList {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.footerLink {
+  font-size: var(--text-sm);
+  color: var(--ink-chalk);
+  transition: color var(--duration-fast) var(--ease-aperture),
+    transform var(--duration-fast) var(--ease-aperture);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.footerLink:hover {
+  color: var(--accent-brass);
+  transform: translateX(3px);
+}
+
+.wordmarkWrap {
+  padding-block: clamp(1.5rem, 4vw, 3rem);
+  border-bottom: 1px solid var(--rule-dark);
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+
+.giantWordmark {
+  font-family: var(--font-sans);
+  font-weight: 500;
+  font-size: clamp(4.8rem, 23vw, 22rem);
+  line-height: 0.82;
+  letter-spacing: -0.06em;
+  color: var(--ink-bone);
+  user-select: none;
+  text-align: center;
+}
+
+.bottomBar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-block: 1.5rem 2rem;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.06em;
+  color: var(--ink-smoke);
+}
+
+.notice {
+  max-width: 66ch;
+  line-height: 1.5;
+}
+
+@media (max-width: 900px) {
+  .topGrid {
+    grid-template-columns: 1fr 1fr;
+  }
+  .brandCol {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 560px) {
+  .topGrid {
+    grid-template-columns: 1fr;
+  }
+}

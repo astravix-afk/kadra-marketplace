@@ -1,0 +1,214 @@
+.shell {
+  min-height: 100vh;
+  background-color: #161513;
+  color: var(--ink-bone);
+  display: flex;
+  flex-direction: column;
+}
+
+.topbar {
+  height: 60px;
+  padding-inline: clamp(0.9rem, 2.5vw, 1.75rem);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  border-bottom: 1px solid var(--rule-dark);
+  background-color: #0e0e0d;
+  flex-shrink: 0;
+}
+
+.left {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  min-width: 0;
+}
+
+.backLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-chalk);
+  padding: 0.42rem 0.7rem;
+  border: 1px solid var(--rule-dark-strong);
+  border-radius: var(--radius-xs);
+  transition: background-color 0.2s var(--ease-aperture), color 0.2s var(--ease-aperture);
+  white-space: nowrap;
+}
+
+.backLink:hover {
+  background-color: var(--ink-bone);
+  color: var(--surface-vault);
+}
+
+.titleMeta {
+  display: flex;
+  align-items: baseline;
+  gap: 0.6rem;
+  min-width: 0;
+}
+
+.tplName {
+  font-size: 0.95rem;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.tierTag {
+  font-family: var(--font-mono);
+  font-size: 0.62rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--accent-brass);
+  border: 1px solid rgba(197, 165, 114, 0.35);
+  padding: 0.18rem 0.45rem;
+  flex-shrink: 0;
+}
+
+.tierTagFree {
+  color: var(--ink-chalk);
+  border-color: var(--rule-dark-strong);
+}
+
+.devices {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 3px;
+  border: 1px solid var(--rule-dark);
+  background-color: #191816;
+  border-radius: var(--radius-xs);
+}
+
+.deviceBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.35rem 0.65rem;
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  color: var(--ink-ash);
+  border-radius: 2px;
+  transition: background-color 0.2s var(--ease-aperture), color 0.2s var(--ease-aperture);
+}
+
+.deviceBtnActive {
+  background-color: var(--ink-bone);
+  color: var(--surface-vault);
+}
+
+.right {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.toolBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  height: 34px;
+  padding-inline: 0.7rem;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ink-chalk);
+  border: 1px solid var(--rule-dark);
+  border-radius: var(--radius-xs);
+  transition: border-color 0.2s var(--ease-aperture), background-color 0.2s var(--ease-aperture);
+  white-space: nowrap;
+}
+
+.toolBtn:hover {
+  border-color: var(--ink-bone);
+}
+
+.actionBtn {
+  background-color: var(--ink-bone);
+  color: var(--surface-vault);
+  border-color: var(--ink-bone);
+}
+
+.actionBtn:hover {
+  background-color: var(--accent-brass);
+  border-color: var(--accent-brass);
+}
+
+.canvasArea {
+  flex: 1;
+  display: flex;
+  align-items: stretch;
+  justify-content: center;
+  padding: 0;
+  background: radial-gradient(circle at 50% 0%, #24221e 0%, #141311 75%);
+  overflow: auto;
+  min-height: calc(100vh - 60px);
+}
+
+.canvasAreaFramed {
+  padding: 1.75rem 1.25rem;
+  align-items: flex-start;
+}
+
+.iframeShell {
+  width: 100%;
+  height: calc(100vh - 60px);
+  background-color: #ffffff;
+  transition: width 0.5s var(--ease-aperture), height 0.5s var(--ease-aperture), border-radius 0.4s var(--ease-aperture);
+  overflow: hidden;
+  border: none;
+}
+
+.iframeShellTablet {
+  width: 768px;
+  max-width: 100%;
+  height: min(1024px, calc(100vh - 116px));
+  border-radius: 10px;
+  box-shadow: 0 35px 90px -20px rgba(0, 0, 0, 0.8);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.iframeShellMobile {
+  width: 390px;
+  max-width: 100%;
+  height: min(844px, calc(100vh - 116px));
+  border-radius: 22px;
+  box-shadow: 0 35px 90px -20px rgba(0, 0, 0, 0.85);
+  border: 6px solid #2b2926;
+}
+
+.iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+  display: block;
+}
+
+.previewOnlyCard {
+  max-width: 720px;
+  margin: auto;
+  padding: clamp(2rem, 5vw, 3.5rem);
+  border: 1px solid var(--rule-dark-strong);
+  background-color: var(--surface-slate);
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+@media (max-width: 920px) {
+  .devices {
+    display: none;
+  }
+  .hideSmall {
+    display: none;
+  }
+}
